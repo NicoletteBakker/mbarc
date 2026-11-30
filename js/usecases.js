@@ -19,12 +19,6 @@ fetch("data/usecases.json")
                     class="usecase-detail"
                 >
 
-                    <div class="usecase-title">
-
-                        ${item.title}
-
-                    </div>
-
                     <div class="usecase-layout ${reverseClass}">
 
                         <img
@@ -32,10 +26,11 @@ fetch("data/usecases.json")
                             alt="${item.title}"
                             class="usecase-image"
                         >
+                        <div class="usecase-title">
 
-                        <div class="usecase-text">
+                            ${item.title}
 
-                            <p>
+                            <p class="usecase-text">
                                 ${item.description}
                             </p>
 

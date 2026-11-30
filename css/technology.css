@@ -8,7 +8,7 @@
 
 .technology-hero h1{
     font-size:clamp(3rem,5vw,5rem);
-    margin:1rem 0 .2rem 0;
+    margin:1rem;
 }
 
 .technology-focus{

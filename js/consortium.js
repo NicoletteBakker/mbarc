@@ -128,6 +128,16 @@ fetch("data/consortium.json")
 
                     </div>
 
+                    <div class="institution-website">
+                        <a
+                            href="${institution.website}"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Visit Website
+                        </a>
+                    </div>
+
                     <div class="back-top">
 
                         <a href="#top">

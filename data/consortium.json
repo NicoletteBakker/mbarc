@@ -27,7 +27,8 @@
           "email": "a.o.n.berish@vu.nl",
           "photo": "assets/img/consortium/id2.jpg"
         }
-      ]
+      ],
+      "researchGroup": ""
     },
 
         {
@@ -51,7 +52,8 @@
           "email": "Bartosz.Janaszek@pw.edu.pl",
           "photo": "assets/img/consortium/id4.jpg"
         }
-      ]
+      ],
+      "researchGroup": ""
     },
 
     {
@@ -74,7 +76,8 @@
           "email": "mohammadali.zoljalali@urv.cat",
           "photo": "assets/img/consortium/id5.jpg"
         }
-      ]
+      ],
+      "researchGroup": "https://www.urv.cat/dquimfi/ficma/en/index.html"
     },
 
     {
@@ -103,7 +106,8 @@
           "email": "david.antonio.hernandez.solarte@izm.fraunhofer.de",
           "photo": "assets/img/consortium/id8.jpg"
         }
-      ]
+      ],
+      "researchGroup": ""
     },
 
       {
@@ -121,7 +125,8 @@
           "email": "el@vetembryo.dk",
           "photo": ""
         }
-      ]
+      ],
+      "researchGroup": ""
     },
 
       {
@@ -144,7 +149,8 @@
             "email": "giulia.pilla@nostics.com",
             "photo": ""
           }
-        ]
+        ],
+      "researchGroup": ""
       },
 
       {
@@ -161,7 +167,8 @@
             "email": "ana-rita.ribeiro@4dcell.com",
             "photo": ""
           }
-        ]
+        ],
+      "researchGroup": ""
       }
   ]
 }
