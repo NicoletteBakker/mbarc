@@ -26,7 +26,7 @@ fetch("data/science.json")
 
                 container.innerHTML += `
 
-                    <article class="science-card">
+                    <article class="science-card" data-type="${item.type}">
 
                         <img
                             src="${item.image}"

@@ -99,17 +99,61 @@
     border-color:var(--title-accent);
 }
 
-.technology-title{
-    width:min(1200px,90vw);
-    margin:0 0 2rem 0;
-    padding-bottom:1rem;
-    border-bottom:1px solid rgba(255,255,255,.08);
-    font-size:1.8rem;
-    font-weight:700;
-    text-transform:uppercase;
-    letter-spacing:4px;
-    color:#A3DE90;
-    font-weight:700;
+
+.technology-title {
+    width: min(1200px, 90vw);
+    margin: 0 auto 2rem auto;
+    padding-bottom: 1rem;
+
+    text-align: center;
+
+    border-bottom: 1px solid rgba(255,255,255,.08);
+
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #A3DE90;
+}
+
+
+/* =====================================
+   TECHNOLOGY - TIPO Y FECHA
+===================================== */
+
+.technology-meta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    width: 100%;
+    margin: 0 auto 1.5rem auto;
+
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.technology-type {
+    color: #A3DE90;
+    font-size: .85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.technology-date {
+    color: rgba(255,255,255,.65);
+    font-size: .9rem;
+    font-weight: 400;
+}
+
+/* Separador visual entre tipo y fecha */
+
+.technology-type::after {
+    content: "|";
+    color: rgba(255,255,255,.3);
+    margin-left: 1rem;
 }
 
 .technology-layout{

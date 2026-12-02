@@ -22,20 +22,6 @@
         "title": "Science Outreach Day",
         "image": "assets/img/chip_biosensor.png",
         "summary": "Presentation of M-BARC technologies to students."
-    },
-    {
-    "type": "conference",
-    "date": "2027-01-15",
-    "title": "Poster at Photonics Conference",
-    "image": "assets/img/chip_biosensor.png",
-    "summary": "First dissemination of project results."
-    },
-    {
-    "type": "conference",
-    "date": "2027-01-15",
-    "title": "Poster at Photonics Conference",
-    "image": "assets/img/chip_biosensor.png",
-    "summary": "First dissemination of project results."
     }
   ]
 }
