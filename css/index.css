@@ -233,15 +233,15 @@
 }
 
 .ivf{
-    background-image:url("../assets/img/IVF_blue.png");
+    background-image:url("assets/img/IVF_blue.png");
 }
 
 .amr{
-    background-image:url("../assets/img/AMR_blue.png");
+    background-image:url("assets/img/AMR_blue.png");
 }
 
 .organoids{
-    background-image:url("../assets/img/ORG_blue.png");
+    background-image:url("assets/img/ORG_blue.png");
 }
 
 .stat-card::before{
