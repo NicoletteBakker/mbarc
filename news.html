@@ -12,53 +12,83 @@
 <script src="js/header.js" defer></script>
 <body>
   <!-- HEADER SUPERIOR -->
+
   <header>
 
-    <!-- Logo M-BARC -->
-    <div class="logo">
-        <img src="assets/logo/LogoNeon.png" alt="Logo M-BARC">
-    </div>
+      <!-- Logo M-BARC -->
+      <div class="logo">
+          <img src="assets/logo/LogoNeon.png" alt="Logo M-BARC">
+      </div>
 
-    <!-- Navegación -->
-    <nav id="main-nav">
-        <ul class="menu">
-            <li><a href="index.html">HOME</a></li>
-            <li><a href="science.html">SCIENCE</a></li>
-            <li><a href="technology.html">TECHNOLOGY</a></li>
-            <li><a href="use_cases.html">USE CASES</a></li>
-            <li><a class="active" href="news.html">NEWS</a></li>
-            <li><a href="consortium.html">CONSORTIUM</a></li>
-        </ul>
-    </nav>
+      <!-- Navegación -->
+      <nav id="main-nav">
+          <ul class="menu">
+              <li><a href="index.html">HOME</a></li>
+              <li><a href="science.html">SCIENCE</a></li>
+              <li><a href="technology.html">TECHNOLOGY</a></li>
+              <li><a href="use_cases.html">USE CASES</a></li>
+              <li><a class="active" href="news.html">NEWS</a></li>
+              <li><a href="consortium.html">CONSORTIUM</a></li>
+          </ul>
+      </nav>
 
-    <!-- Acciones: buscador y hamburguesa -->
-    <div class="header-actions">
-
-        <div class="search">
-            <i class="fas fa-search"></i>
-        </div>
-
-        <button class="menu-toggle"
-                id="menu-toggle"
-                aria-label="Abrir menú"
-                aria-expanded="false"
-                aria-controls="main-nav">
-
+      <!-- Acciones: buscador y hamburguesa -->
+      <div class="header-actions">
+        
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            >
             <span></span>
             <span></span>
             <span></span>
+        </button> 
 
-        </button>
+                <div class="search">
 
-    </div>
+                    <button
+                        type="button"
+                        id="search-toggle"
+                        aria-label="Open search"
+                        aria-expanded="false"
+                        aria-controls="site-search"
+                    >
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                    </button>
 
-    <!-- Logo Unión Europea -->
-    <div class="eu-funded">
-        <img src="assets/logo/eulogo03.png"
-             alt="European Union flag">
-    </div>
+                    <input
+                        type="search"
+                        id="site-search"
+                        placeholder="Search..."
+                        aria-label="Search the website"
+                        aria-controls="search-results"
+                        aria-autocomplete="list"
+                        autocomplete="off"
+                    >
 
-</header>
+                    <div
+                        id="search-results"
+                        role="region"
+                        aria-label="Search results"
+                        aria-live="polite"
+                    ></div>
+
+                </div>
+
+      </div>
+
+      <!-- Logo Unión Europea -->
+      <div class="eu-funded">
+          <img src="assets/logo/eulogo03.png"
+              alt="European Union flag">
+      </div>
+
+  </header>
+
 
   <!-- CONTENIDO PRINCIPAL -->
   <main>
@@ -84,9 +114,18 @@
   </main>
 
   <!-- FOOTER -->
-  <footer class="footer">
-    <p>&copy; 2026 HORIZON-CL4-2025-04-DIGITAL-EMERGING-01. All rights reserved.</p>
-  </footer>
+    <footer class="footer">
+        <p>&copy; 2026 HORIZON-CL4-2025-04-DIGITAL-EMERGING-01. All rights reserved.</p>
+        <a
+            href="https://www.linkedin.com/company/m-barc/posts/"
+            class="footer-linkedin"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="M-BARC on LinkedIn"
+        >
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+    </footer>
  
 
 <!-- Scripts -->

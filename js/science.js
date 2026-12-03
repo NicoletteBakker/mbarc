@@ -24,9 +24,15 @@ fetch("data/science.json")
 
             filteredItems.forEach(item => {
 
+                const itemIndex = data.sections.indexOf(item);
+
                 container.innerHTML += `
 
-                    <article class="science-card" data-type="${item.type}">
+                    <article
+                        id="science-item-${itemIndex}"
+                        class="science-card"
+                        data-type="${item.type}"
+                    >
 
                         <img
                             src="${item.image}"

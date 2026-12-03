@@ -1,291 +1,493 @@
-html{
-    scroll-behavior:smooth;
+
+html {
+    scroll-behavior: smooth;
 }
 
 .institution-navigation,
 .institution-section,
-.consortium-hero{
-
-    width:min(1400px, 90%);
-    margin:0 auto;
+.consortium-hero {
+    width: min(1400px, 90%);
+    margin: 0 auto;
 }
 
-.consortium-page{
-    width:min(1400px,90vw);
-    margin:0 auto;
-    padding:0 2rem;
+.consortium-page {
+    width: min(1400px, 90%);
+    margin: 0 auto;
+    padding: 0 2rem;
+    box-sizing: border-box;
 }
 
-.consortium-hero{
-    text-align:center;
-    padding:1.5rem 0 2rem 0;
+.consortium-hero {
+    text-align: center;
+    padding: 1.5rem 0 2rem;
 }
 
-.consortium-hero h1{
-    font-size:clamp(3rem,5vw,5rem);
-    margin:1rem;
-    line-height:1;
+.consortium-hero h1 {
+    font-size: clamp(2rem, 5vw, 5rem);
+    margin: 1rem;
+    line-height: 1;
 }
 
-.institution-nav{
-    width:720px;
-    margin:3rem auto;
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    gap:1.5rem;
+.institution-nav {
+    width: min(720px, 100%);
+    margin: 3rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    box-sizing: border-box;
 }
 
-.institution-nav a{
-    display:flex;
-    align-items:center;
-    gap:.75rem;
-    padding:.9rem 1.5rem;
-    text-decoration:none;
-    color:white;
+.institution-nav a {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .9rem 1.5rem;
+    text-decoration: none;
+    color: white;
+    box-sizing: border-box;
+    min-width: 0;
 }
 
-.institution-nav a:hover{
-    transform:translateY(-2px);
-    border-color:var(--title-accent);
-    background:rgba(79,89,242,.08);
+.institution-nav a:hover {
+    transform: translateY(-2px);
+    border-color: var(--title-accent);
+    background: rgba(79, 89, 242, .08);
 }
 
-.institution-logo-link{
-    width:160px;
-    height:95px;
-    background:#ffffff !important;
-    border-radius:16px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:0;
-    transition:
-        transform .25s ease,
-        box-shadow .25s ease;
-    box-sizing:border-box;
+.institution-logo-link {
+    width: 160px;
+    height: 95px;
+    background: #fff !important;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: transform .25s ease, box-shadow .25s ease;
+    box-sizing: border-box;
+    flex-shrink: 0;
 }
 
-.institution-logo-link img{
-    max-width:120%;
-    max-height:120%;
-    object-fit:contain;
-    display:block;
+.institution-logo-link img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    display: block;
 }
 
-.institution-logo-link:hover{
-    background:#ffffff !important;
-    transform:scale(1.05);
-    box-shadow:
-        0 0 20px rgba(79,89,242,.35);
+.institution-logo-link:hover {
+    background: #fff !important;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(79, 89, 242, .35);
 }
 
-.institution-name{
+.institution-name {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.institution-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    height: 32px;
+    padding: 0 12px;
+    border-radius: 999px;
+    background: var(--text-color);
+    color: #262626;
+    font-size: .75rem;
+    font-weight: 700;
     white-space: nowrap;
+    flex-shrink: 0;
 }
 
-.institution-badge{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    min-width:48px;
-    height:32px;
-    padding:0 12px;
-    border-radius:999px;
-    background:var(--text-color);   
-    color:#262626;
-    font-size:0.75rem;
-    font-weight:700;
-    white-space:nowrap;
-    flex-shrink:0;
+.institution-section {
+    padding-top: 2rem;
+    padding-bottom: 1.5rem;
+    margin-top: .5rem;
+    border-top: 1px solid rgba(255, 255, 255, .08);
+    box-sizing: border-box;
 }
 
-.institution-section{
-    padding-top:2rem;
-    padding-bottom:1.5rem;
-    margin-top:.5rem;
-    border-top: 1px solid rgba(255,255,255,.08);
+.institution-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    text-align: center;
+    margin-bottom: 1rem;
 }
 
-.institution-header{
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    gap:2rem;
-    text-align:center;
-    margin-bottom:1rem;
+.institution-header img {
+    width: min(180px, 70%);
+    height: 90px;
+    object-fit: contain;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-sizing: border-box;
 }
 
-.institution-header img{
-    width:180px;
-    height:90px;
-    object-fit:contain;
-    background:white;
-    padding:12px;
-    border-radius:12px;
-    object-fit:contain;
+.institution-header h2 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
+    margin-bottom: .5rem;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
 }
 
-.institution-header h2{
-    text-transform:uppercase;
-    letter-spacing:3px;
-    font-size:2rem;
-    margin-bottom:.5rem;
-    line-height:1.2;
+.institution-header h2 a {
+    color: white;
+    text-decoration: none;
 }
 
-.institution-header h2 a{
-    color:white;
-    text-decoration:none;
+.institution-country {
+    margin-top: .5rem;
+    color: rgba(255, 255, 255, .7);
+    font-size: 1rem;
+    letter-spacing: 1px;
 }
 
-.institution-country{
-    margin-top:.5rem;
-    color:rgba(255,255,255,.7);
-    font-size:1rem;
-    letter-spacing:1px;
+.institution-header h2 a:hover {
+    color: var(--title-accent);
 }
 
-.institution-header h2 a:hover{
-    color:var(--title-accent);
+.institution-header p {
+    opacity: .8;
 }
 
-.institution-header p{
-    opacity:.8;
+.institution-logo {
+    width: min(220px, 100%);
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 16px;
+    padding: 1rem;
+    flex-shrink: 0;
+    box-sizing: border-box;
 }
 
-.institution-logo{
-    width:220px;
-    height:120px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    background:white;
-    border-radius:16px;
-    padding:1rem;
-    flex-shrink:0;
+.participants-grid {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    box-sizing: border-box;
 }
 
-.participants-grid{
-    width:80%;
-    margin:0 auto;
-    display:grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap:2rem;
+.participant-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 180px;
+    background-color: #4462c471;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    padding: .6rem;
+    border-radius: 5px;
+    box-sizing: border-box;
 }
 
-.participant-card{
-    width:100%;
-    min-height:160px;
-    background-color:#4462c471;
-    display:flex;
-    align-items:center;
-    gap:1.5rem;
-    padding:1rem;
-    border-radius:5px;
+.participant-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px rgba(79, 89, 242, .25);
+    border-color: #4f59f2;
 }
 
-
-.participant-card:hover{
-    transform:translateY(-4px);
-    box-shadow: 0 0 25px rgba(79,89,242,.25);
-    border-color:#4f59f2;
+.participant-photo {
+    width: 160px !important;
+    height: 160px !important;
+    max-width: 40%;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    border: none !important;
+    background: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    flex-shrink: 0;
 }
 
-.participant-photo{
-    width:160px !important;
-    height:160px !important;
-    object-fit:cover;
-    display:block;
-    border-radius:12px;
-    border:none !important;
-    background:none !important;
-    padding:0 !important;
-    margin:0 !important;
-    flex-shrink:0;
+.participant-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
-.participant-role{
-    display:block;
-    color:#ffc857;
-    text-transform:uppercase;
-    letter-spacing:2px;
-    font-size:.8rem;
-    margin-bottom:.75rem;
+.participant-role {
+    display: block;
+    color: #ffc857;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: .8rem;
+    margin-bottom: .75rem;
 }
 
-.participant-content h3{
-    margin:.3rem 0;
-    font-size:1.8rem;
+.participant-content h3 {
+    margin: .3rem 0;
+    font-size: clamp(1.1rem, 1.8vw, 1.8rem);
+    overflow-wrap: anywhere;
 }
 
-.participant-email{
-    color:var(--accent-color);
-    text-decoration:none;
+.participant-email {
+    color: var(--accent-color);
+    text-decoration: none;
+    overflow-wrap: anywhere;
 }
 
-.participant-email:hover{
-    text-decoration:underline;
+.participant-email:hover {
+    text-decoration: underline;
 }
 
-.back-top{
-    margin-top:1rem;
-    text-align:right;
+.back-top {
+    margin-top: 1rem;
+    text-align: right;
 }
 
-.back-top a{
-    display:inline-block;
-    padding:.75rem 1.5rem;
-    border:1px solid rgba(255,255,255,.15);
-    border-radius:999px;
-    color:rgba(255,255,255,.65);
-    text-decoration:none;
-    transition:.3s;
+.back-top a {
+    display: inline-block;
+    padding: .75rem 1.5rem;
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 999px;
+    color: rgba(255, 255, 255, .65);
+    text-decoration: none;
+    transition: .3s;
 }
 
-.back-top a:hover{
-    color:white;
-    border-color:rgba(255,255,255,.3);
-    background:rgba(255,255,255,.04);
-    transform:translateY(-2px);
+.back-top a:hover {
+    color: white;
+    border-color: rgba(255, 255, 255, .3);
+    background: rgba(255, 255, 255, .04);
+    transform: translateY(-2px);
 }
 
-.institution-website{
-    margin-top:1rem;
-    text-align:right;
+.institution-website {
+    margin-top: 1rem;
+    text-align: right;
 }
 
-.institution-website a{
-    display:inline-block;
-    padding:.75rem 1.5rem;
-    border:1px solid rgba(255,255,255,.15);
-    border-radius:999px;
-    color:var(--accent-color);
-    text-decoration:none;
-    transition:.3s;
+.institution-website a {
+    display: inline-block;
+    padding: .75rem 1.5rem;
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 999px;
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: .3s;
 }
 
-.institution-website:hover{
-    color:white;
-    border-color:rgba(255,255,255,.3);
-    background:rgba(255,255,255,.04);
-    transform:translateY(-2px);
+.institution-website:hover {
+    color: white;
+    border-color: rgba(255, 255, 255, .3);
+    background: rgba(255, 255, 255, .04);
+    transform: translateY(-2px);
 }
 
-@media(max-width:768px){
-
-    .participant-card{
-        flex-direction:column;
-        text-align:center;
+@media (max-width: 900px) {
+    .participants-grid {
+        grid-template-columns: 1fr;
+        max-width: 650px;
     }
 
-    .participants-grid{
-        grid-template-columns:1fr;
+    .institution-nav {
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .consortium-page {
+        width: 94%;
+        padding: 0;
     }
 
-    .institution-header{
-        flex-direction:column;
-        text-align:center;
+    .consortium-hero {
+        padding: 1rem 0 .5rem;
     }
+
+    .consortium-hero h1 {
+        font-size: clamp(2rem, 7vw, 3rem);
+        margin: .75rem 0;
+    }
+
+    .institution-nav {
+        width: 100%;
+        margin: .1rem auto 1.5rem;
+        gap: 1rem;
+    }
+
+    .institution-nav a {
+        max-width: 100%;
+        padding: .5rem;
+        gap: .5rem;
+    }
+
+    .institution-logo-link {
+        width: 120px;
+        height: 75px;
+    }
+
+    .institution-section {
+        padding-top: 1.5rem;
+    }
+
+    .institution-header {
+        gap: 1rem;
+    }
+
+    .institution-header h2 {
+        font-size: clamp(1.2rem, 4vw, 1.7rem);
+        letter-spacing: 2px;
+    }
+
+    .participants-grid {
+        width: 100%;
+        gap: 1.2rem;
+    }
+
+    .participant-card {
+        gap: 1rem;
+    }
+
+    .participant-photo {
+        width: 120px !important;
+        height: 120px !important;
+    }
+
+    .back-top,
+    .institution-website {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .institution-nav {
+        gap: .75rem;
+    }
+
+    .institution-nav a {
+        padding: .35rem;
+        gap: .4rem;
+    }
+
+    .institution-logo-link {
+        width: 95px;
+        height: 65px;
+        border-radius: 10px;
+    }
+
+    .institution-badge {
+        min-width: 36px;
+        height: 26px;
+        padding: 0 8px;
+        font-size: .65rem;
+    }
+
+    .institution-section {
+        padding-top: 1.2rem;
+        padding-bottom: 1rem;
+    }
+
+    .institution-header img {
+        height: 75px;
+    }
+
+    .institution-header h2 {
+        font-size: 1.15rem;
+        letter-spacing: 1.5px;
+    }
+
+    .institution-country {
+        font-size: .85rem;
+    }
+
+    .participant-card {
+        min-height: 135px;
+        padding: .5rem;
+        gap: .8rem;
+    }
+
+    .participant-photo {
+        width: 95px !important;
+        height: 95px !important;
+    }
+
+    .participant-role {
+        font-size: .7rem;
+        letter-spacing: 1px;
+        margin-bottom: .4rem;
+    }
+
+    .participant-content h3 {
+        font-size: 1.05rem;
+    }
+
+    .participant-email {
+        font-size: .8rem;
+    }
+
+    .back-top a,
+    .institution-website a {
+        padding: .6rem 1rem;
+        font-size: .85rem;
+    }
+}
+
+/* AVATAR PARA PARTICIPANTES SIN FOTOGRAFÍA */
+
+.participant-avatar {
+    width: 100px;
+    height: 100px;
+    flex: 0 0 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #8ed8f8;
+    color: #17365d;
+    font-size: 1.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* BOTONES EN PARALELO */
+
+.institution-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.institution-actions .institution-website,
+.institution-actions .back-top {
+    margin: 0;
+    text-align: center;
+}
+
+/* AVATAR EN MÓVIL */
+
+@media (max-width: 768px) {
+    .participant-avatar {
+        width: 120px;
+        height: 120px;
+        flex-basis: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    .participant-avatar {
+        width: 85px;
+        height: 85px;
+        flex-basis: 85px;
+        font-size: 1.4rem;
+}
 }

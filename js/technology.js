@@ -18,17 +18,16 @@ fetch("data/technology.json")
                     `)
                     .join("");
 
-            container.innerHTML += `
 
+            const sectionHTML = `
                 <section
+                    id="technology-item-${section.number}"
                     class="technology-section"
                     data-type="${section.type}"
                 >
 
                     <div class="technology-title">
-
                         ${section.number}. ${section.title}
-
                     </div>
 
                     <div class="technology-meta">
@@ -60,6 +59,22 @@ fetch("data/technology.json")
                     </div>
                 </section>
             `;
+
+            if (section.link) {
+                container.innerHTML += `
+                    <a
+                        href="${section.link}"
+                        class="technology-card-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        ${sectionHTML}
+                    </a>
+                `;
+            } else {
+                container.innerHTML += sectionHTML;
+            }
+
         });
 
         const filterButtons =

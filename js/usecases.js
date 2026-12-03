@@ -21,20 +21,19 @@ fetch("data/usecases.json")
 
                     <div class="usecase-layout ${reverseClass}">
 
+                        <h2 class="usecase-title">
+                            ${item.title}
+                        </h2>
+
                         <img
                             src="${item.image}"
                             alt="${item.title}"
                             class="usecase-image"
                         >
-                        <div class="usecase-title">
 
-                            ${item.title}
-
-                            <p class="usecase-text">
-                                ${item.description}
-                            </p>
-
-                        </div>
+                        <p class="usecase-text">
+                            ${item.description}
+                        </p>
 
                     </div>
 
@@ -44,26 +43,19 @@ fetch("data/usecases.json")
 
         });
 
-    });
+        const hash = window.location.hash;
 
-    const hash = window.location.hash;
+        if (hash) {
 
-    if (hash) {
-
-        setTimeout(() => {
-
-            const target =
-                document.querySelector(hash);
+            const target = document.querySelector(hash);
 
             if (target) {
-
                 target.scrollIntoView({
                     behavior: "smooth",
                     block: "start"
                 });
-
             }
 
-        }, 100);
+        }
 
-    }
+    });

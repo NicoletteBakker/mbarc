@@ -43,16 +43,17 @@
 .hero-meta{
     display:flex;
     align-items:center;
-    gap:1rem;
-
+    gap:clamp(.5rem,1.5vw,1rem);
     margin-top:0.5rem;
+    font-size:clamp(.7rem,1.5vw,1rem);
+    flex-wrap:wrap;
 }
 
 .line{
-    width:40px;
+    width:clamp(20px,3vw,40px);
     height:3px;
-
     background:var(--detail-color);
+    flex-shrink:0;
 }
 
 .hero-image{
@@ -86,17 +87,15 @@
     pointer-events:none;
 }
 
-.hero-caption{
-    position:absolute;
-
-    margin-top:0.5rem;
-
-    text-align:right;
-
-    font-size:0.7rem;
-    letter-spacing:2px;
-
-    opacity:0.7;
+.hero-caption {
+    position: absolute;
+    margin-top: 0.5rem;
+    text-align: right;
+    font-size: clamp(0.55rem, 0.7vw, 0.7rem);
+    letter-spacing: clamp(0.8px, 0.15vw, 2px);
+    opacity: 0.7;
+    box-sizing: border-box;
+    max-width: 100%;
 }
 
 .hero-text{
@@ -120,27 +119,30 @@
 
     margin-bottom:0.2rem;
 }
+.hero-europe {
+    display: block;
+    margin-top: 0.4rem;
+    margin-bottom: 0;
+    font-family: "Kaushan Script", cursive;
+    font-size: 1.2em;
+    line-height: 0.95;
+    color: var(--title-accent);
+    transform: skew(-5deg);
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(79, 89, 242, 0.25);
+}
 
-.hero-europe{
-    display:block;
+@media (max-width: 900px) {
+    .hero-europe {
+        font-size: 1.1em;
+    }
+}
 
-    margin-top:0.4rem;
-    margin-bottom:0;
-
-    font-family:"Kaushan Script", cursive;
-
-    font-size:1.2em;
-
-    line-height:0.95;
-
-    color:var(--title-accent);
-
-    transform:skew(-5deg);
-
-    letter-spacing:2px;
-
-    text-shadow:
-        0 0 8px rgba(79,89,242,.25);
+@media (max-width: 600px) {
+    .hero-europe {
+        font-size: 1em;
+        letter-spacing: 1.5px;
+    }
 }
 
 .hero-text h1{
@@ -231,15 +233,15 @@
 }
 
 .ivf{
-    background-image:url("assets/img/IVF_blue.png");
+    background-image:url("../assets/img/IVF_blue.png");
 }
 
 .amr{
-    background-image:url("assets/img/AMR_blue.png");
+    background-image:url("../assets/img/AMR_blue.png");
 }
 
 .organoids{
-    background-image:url("assets/img/ORG_blue.png");
+    background-image:url("../assets/img/ORG_blue.png");
 }
 
 .stat-card::before{
@@ -332,15 +334,15 @@
     }
 
     .hero-text h1{
-        font-size:clamp(2.5rem,5vw,5rem);
+        font-size:clamp(2rem,4.5vw,3.5rem);
     }
 
     .hero-text h2{
-        font-size:1.8rem;
+        font-size:clamp(1.1rem,2vw,1.5rem);
     }
 
     .hero-text p{
-        font-size:1.3rem;
+        font-size:clamp(0.9rem,1.5vw,1.1rem);
     }
 
     .stat-card{
@@ -356,11 +358,8 @@
 
     .hero{
         flex-direction:column;
-
         min-height:auto;
-
         gap:2rem;
-
         padding-top:1rem;
         padding-bottom:1rem;
     }
@@ -372,11 +371,8 @@
 
     .hero-image img{
         width:100%;
-
         max-width:700px;
-
         margin:0 auto;
-
         display:block;
     }
 
@@ -385,24 +381,21 @@
     }
 
     .hero-text h1{
-        font-size:clamp(2rem,9vw,3.5rem);
-
+        font-size:clamp(1.8rem,6vw,2.5rem);
         margin-bottom:1rem;
     }
 
     .hero-text h2{
-        font-size:1.5rem;
+        font-size:clamp(1rem,3.5vw,1.3rem);
     }
 
     .hero-text p{
-        font-size:1.1rem;
-
+        font-size:clamp(0.85rem,2.8vw,1rem);
         text-align:center;
     }
 
     .hero-meta{
         flex-wrap:wrap;
-
         justify-content:center;
     }
 
@@ -412,9 +405,7 @@
 
     .stat-card{
         width:100%;
-
         max-width:450px;
-
         height:180px;
     }
 }
@@ -430,19 +421,15 @@
     }
 
     .hero-text h1{
-        font-size:1.8rem;
+        font-size:1.7rem;
     }
 
     .hero-text h2{
-        font-size:1.25rem;
+        font-size:1.1rem;
     }
 
     .hero-text p{
-        font-size:1rem;
-    }
-
-    .hero-caption{
-        font-size:0.6rem;
+        font-size:0.9rem;
     }
 
     .stat-card{
@@ -455,5 +442,76 @@
 
     .stat-card p{
         font-size:0.9rem;
+    }
+}
+
+/* AJUSTES DE COMPOSICIÓN EN MÓVILES */
+@media (max-width: 768px) {
+
+    /* Nuevo orden: título, imagen, subtítulo, descripción y metadatos */
+    .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "heading"
+            "image"
+            "subtitle"
+            "description"
+            "meta";
+        row-gap: 1.5rem;
+    }
+
+    .hero-text {
+        display: contents;
+    }
+
+    .hero-text h1 {
+        grid-area: heading;
+        margin: 0;
+    }
+
+    .hero-image {
+        grid-area: image;
+    }
+
+    .hero-text h2 {
+        grid-area: subtitle;
+        margin: 1rem 0 0;
+    }
+
+    .hero-text p {
+        grid-area: description;
+        margin: 0;
+    }
+
+    .hero-meta {
+        grid-area: meta;
+        justify-content: center;
+    }
+
+    /* Pie de imagen */
+    .hero-caption {
+        font-size: .55rem;
+        letter-spacing: .8px;
+    }
+
+    /* Tarjetas algo más compactas */
+    .stat-card {
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero {
+        row-gap: 1.2rem;
+    }
+
+    .hero-caption {
+        font-size: .55rem;
+    }
+
+    .stat-card {
+        height: 120px;
     }
 }

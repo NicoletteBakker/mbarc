@@ -7,12 +7,12 @@
 }
 
 .science-hero h1{
-    font-size:clamp(3rem,5vw,5rem);
-    margin: 1rem;
+    font-size:clamp(2rem,5vw,5rem);
+    margin:1rem;
 }
 
 .science-hero p{
-    font-size:1.1rem;
+    font-size:clamp(.9rem,1.2vw,1.1rem);
     font-weight:300;
     line-height:1.7;
     text-align:justify;
@@ -23,8 +23,8 @@
 .science-focus{
     color:#A3DE90;
     text-transform:uppercase;
-    letter-spacing:4px;
-    font-size:1rem;
+    letter-spacing:clamp(1.5px,.3vw,4px);
+    font-size:clamp(.75rem,1vw,1rem);
     font-weight:700;
     margin:1.5rem 0 1rem 0;
 }
@@ -42,10 +42,11 @@
     background:none;
     border:1px solid rgba(255,255,255,.15);
     color:white;
-    padding:.8rem 1.2rem;
+    padding:clamp(.5rem, 1vw, .8rem) clamp(.8rem, 1.5vw, 1.2rem);
     border-radius:999px;
     cursor:pointer;
     transition:.3s;
+    font-size:clamp(.75rem, 1vw, .95rem);
 }
 
 .science-filters button:hover,
@@ -212,10 +213,7 @@
     font-size: .85rem;
 }
 
-
-/* =====================================
-   TABLETS
-===================================== */
+/* TABLETS */
 
 @media (max-width: 900px) {
 
@@ -225,12 +223,20 @@
         gap: 1.2rem;
     }
 
+    .science-card h3 {
+        font-size: clamp(1rem, 1.8vw, 1.25rem);
+    }
+
+    .science-summary {
+        font-size: clamp(.85rem, 1.3vw, .95rem);
+    }
+
+    .science-date {
+        font-size: .8rem;
+    }
 }
 
-
-/* =====================================
-   MÓVILES
-===================================== */
+/* MÓVILES */
 
 @media (max-width: 600px) {
 
@@ -246,15 +252,19 @@
     }
 
     .science-card-content {
-        padding: 1.2rem;
+        padding: 1rem;
     }
 
     .science-card h3 {
-        font-size: 1.2rem;
+        font-size: clamp(.95rem, 4vw, 1.15rem);
     }
 
     .science-summary {
-        font-size: .95rem;
+        font-size: clamp(.85rem, 3.2vw, .95rem);
+        line-height: 1.7;
     }
 
+    .science-date {
+        font-size: .75rem;
+    }
 }

@@ -1,177 +1,345 @@
+
+/* =========================================================
+   M-BARC - GLOBAL STYLESHEET
+   Shared styles for all website pages
+   ========================================================= */
+
+
+/* =========================================================
+   1. GLOBAL VARIABLES
+   ========================================================= */
+
 :root {
     --bg-color: #020118;
     --text-color: #F1FAEE;
-    --accent-color: #A8DADC; /* morado enlaces */
+    --accent-color: #A8DADC;
     --title-accent: #4f59f2;
-    /* --title-eme: #2e39d7; azul #457B9D de la M */
-    --detail-color: #E63946; /* rojo detalles */
+    --detail-color: #E63946;
+
+    --header-height: 100px;
+    --content-width: 1400px;
+    --page-padding: clamp(1rem, 3vw, 2rem);
+
+    --transition: 0.3s ease;
 }
 
-*{
+
+/* =========================================================
+   2. RESET AND BASE STYLES
+   ========================================================= */
+
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
-html,
-body{
-    overflow-x:hidden;
-    min-height:100vh;
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
 }
 
 body {
-background-color: var(--bg-color);
-color: var(--text-color);
-font-family: system-ui, sans-serif;
+    display: flex;
+    flex-direction: column;
 
-min-height: 100vh;
+    min-height: 100vh;
+    margin: 0;
 
-margin: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+
+    overflow-x: hidden;
 }
 
-main,
-header,
-footer{
-    padding:0 2rem;
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    padding-inline: var(--page-padding);
+}
+
+section {
+    scroll-margin-top: 110px;
+}
+
+p {
+    line-height: 1.7;
 }
 
 
-/* =================================
-   HEADER GENERAL
-================================= */
+/* =========================================================
+   3. HEADER - DESKTOP
+   ========================================================= */
 
 header {
-    width: 100%;
-    min-height: 100px;
-    padding: 10px clamp(15px, 2vw, 35px);
+    position: relative;
+    z-index: 1000;
 
     display: grid;
     grid-template-columns:
-        minmax(130px, 250px)
+        minmax(130px, 220px)
         minmax(0, 1fr)
         auto
-        minmax(100px, 180px);
+        minmax(100px, 160px);
 
     align-items: center;
-    gap: clamp(10px, 1.5vw, 25px);
+    column-gap: clamp(12px, 1.5vw, 24px);
 
+    width: 100%;
+    min-height: var(--header-height);
+    padding: 10px clamp(15px, 2vw, 35px);
     box-sizing: border-box;
-    position: relative;
-    z-index: 1000;
+
+    border-bottom: 1px solid var(--detail-color);
 }
 
-/* LOGO M-BARC */
+/* Centrado del menú en el espacio disponible */
+#main-nav {
+    justify-self: stretch;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+/* Separación entre buscador y logo europeo */
+.header-actions {
+    justify-self: end;
+    margin-right: 12px;
+}
+
+/* Logo principal */
 
 .logo {
-    width: 100%;
-    max-width: 250px;
+    display: flex;
+    align-items: center;
     min-width: 0;
 }
 
 .logo img {
     width: 100%;
-    height: auto;
+    max-width: 250px;
     max-height: 100px;
-    display: block;
     object-fit: contain;
+    object-position: left center;
 }
 
-/* NAVEGACIÓN */
+/* Navegación */
 
-header nav {
+#main-nav {
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     min-width: 0;
 }
 
-.menu {
+#main-nav ul,
+#main-nav .menu {
     display: flex;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
-    flex-wrap: nowrap;
 
-    gap: clamp(8px, 1.3vw, 22px);
+    gap: clamp(7px, 1vw, 18px);
 
-    list-style: none;
-    padding: 0;
     margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-.menu a {
-    color: white;
-    text-decoration: none;
+#main-nav li {
+    margin: 0;
+    padding: 0;
+}
+
+#main-nav a {
+    position: relative;
+    display: inline-block;
+    padding: 8px 0;
+
+    color: var(--text-color);
+    font-size: clamp(10px, 0.95vw, 15px);
+    font-weight: 500;
+    letter-spacing: 0.02em;
     white-space: nowrap;
 
-    font-size: clamp(10px, 0.85vw, 16px);
-    letter-spacing: clamp(0px, 0.07vw, 1.5px);
-
-    position: relative;
-    padding: 10px 0;
+    transition: color var(--transition);
 }
 
-.menu a.active::after {
+#main-nav a:hover {
+    color: var(--accent-color);
+}
+
+#main-nav a.active::after {
     content: "";
     position: absolute;
     left: 0;
-    bottom: -12px;
+    bottom: 0;
     width: 100%;
-    height: 3px;
-    background: #A3DE90;
+    height: 2px;
+    background-color: var(--accent-color);
 }
 
-/* BUSCADOR Y BOTÓN HAMBURGUESA */
+/* Acciones */
 
 .header-actions {
     display: flex;
     align-items: center;
-    gap: 18px;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+    min-width: 0;
 }
 
+/* Logo europeo */
+
+.eu-funded {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    min-width: 0;
+}
+
+.eu-funded img {
+    width: 100%;
+    max-width: 160px;
+    max-height: 85px;
+    object-fit: contain;
+    object-position: right center;
+}
+
+
+/* =========================================================
+   4. SEARCH - HEADER
+   ========================================================= */
+
 .search {
-    padding-left: 25px;
-    border-left: 1px solid rgba(255,255,255,.2);
-
-    color: white;
-    font-size: clamp(20px, 1.8vw, 30px);
-
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
+    margin-right: 14px;
+    padding: 0;
+    border: 0;
+    color: var(--text-color);
 }
 
-/* BOTÓN HAMBURGUESA */
+#search-toggle {
+    flex-shrink: 0;
+    padding: 6px;
+    border: 0;
+    background: transparent;
+    color: var(--text-color);
+    font-size: 20px;
+    cursor: pointer;
+    transition: color var(--transition);
+}
+
+#search-toggle:hover {
+    color: var(--accent-color);
+}
+
+#site-search {
+    display: none;
+
+    width: 125px;
+    max-width: 20vw;
+    height: 32px;
+    margin-left: 6px;
+    padding: 5px 10px;
+
+    box-sizing: border-box;
+
+    background: #080720;
+    color: var(--text-color);
+
+    border: 1px solid rgba(168, 218, 220, 0.4);
+    border-radius: 5px;
+
+    outline: none !important;
+    box-shadow: none !important;
+    appearance: none;
+    -webkit-appearance: none;
+
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.search.search-open #site-search {
+    display: block;
+}
+
+#site-search::placeholder {
+    color: rgba(241, 250, 238, 0.55);
+}
+
+#site-search:focus {
+    border-color: 1px solid var(--accent-color);
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Evita contornos adicionales del navegador */
+
+#site-search::-webkit-search-decoration,
+#site-search::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+}
+
+/* Botón de menú */
 
 .menu-toggle {
     display: none;
-
     width: 38px;
     height: 38px;
-    padding: 6px;
-
-    border: none;
-    background: transparent;
-    cursor: pointer;
+    padding: 7px;
 
     flex-direction: column;
-    justify-content: center;
     align-items: center;
-    gap: 6px;
+    justify-content: center;
+    gap: 5px;
+
+    border: 0;
+    background: transparent;
 }
 
 .menu-toggle span {
     display: block;
-    width: 26px;
+    width: 24px;
     height: 2px;
-
-    background: white;
+    background-color: var(--text-color);
     border-radius: 2px;
-
-    transition: transform .3s ease, opacity .3s ease;
+    transition: transform var(--transition), opacity var(--transition);
 }
 
-/* ANIMACIÓN A UNA X */
-
 .menu-toggle.active span:nth-child(1) {
-    transform: translateY(8px) rotate(45deg);
+    transform: translateY(7px) rotate(45deg);
 }
 
 .menu-toggle.active span:nth-child(2) {
@@ -179,308 +347,464 @@ header nav {
 }
 
 .menu-toggle.active span:nth-child(3) {
-    transform: translateY(-8px) rotate(-45deg);
-}
-
-/* LOGO UNIÓN EUROPEA */
-
-.eu-funded {
-    width: 100%;
-    max-width: 180px;
-    min-width: 0;
-
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-}
-
-.eu-funded img {
-    width: 100%;
-    height: auto;
-    max-height: 90px;
-    display: block;
-    object-fit: contain;
+    transform: translateY(-7px) rotate(-45deg);
 }
 
 
-/* =================================
-   TABLET Y MÓVIL: MENOS DE 900 PX
-================================= */
+/* =========================================================
+   4B. ADAPTACIÓN DE ESCRITORIO
+   ========================================================= */
+
+@media (min-width: 901px) and (max-width: 1250px) {
+
+    header {
+        grid-template-columns:
+            minmax(115px, 175px)
+            minmax(0, 1fr)
+            auto
+            minmax(85px, 125px);
+
+        column-gap: 10px;
+        padding-inline: 15px;
+    }
+
+    .logo img {
+        max-width: 175px;
+    }
+
+    #main-nav ul,
+    #main-nav .menu {
+        gap: clamp(5px, 0.65vw, 9px);
+    }
+
+    #main-nav a {
+        font-size: clamp(9px, 0.85vw, 11px);
+        letter-spacing: 0;
+    }
+
+    .eu-funded img {
+        max-width: 125px;
+        max-height: 65px;
+    }
+
+    .search {
+        margin-right: 8px;
+    }
+
+}
+
+
+/* =========================================================
+   4C. TABLETS AND MOBILE
+   ========================================================= */
 
 @media (max-width: 900px) {
 
     header {
         grid-template-columns: minmax(0, 1fr) auto auto;
         min-height: 80px;
-        padding: 10px 20px;
         gap: 15px;
-    }
-
-    /* LOGO */
-
-    .logo {
-        max-width: 190px;
+        padding: 10px 20px;
     }
 
     .logo img {
-        max-height: 65px;
+        max-width: 190px;
+        max-height: 75px;
     }
 
-    /* OCULTAR MENÚ HORIZONTAL */
-
-    header nav {
+    #main-nav {
         display: none;
-
         position: absolute;
         top: 100%;
         left: 0;
         right: 0;
-
         width: 100%;
-        padding: 20px 0;
-
-        background: var(--bg-color);
-
-        border-top: 1px solid rgba(255,255,255,.15);
-        border-bottom: 1px solid rgba(255,255,255,.15);
-
+        padding: 15px 20px 25px;
+        background-color: var(--bg-color);
+        border-top: 1px solid rgba(168, 218, 220, 0.2);
+        border-bottom: 1px solid rgba(168, 218, 220, 0.3);
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
         box-sizing: border-box;
     }
 
-    /* MENÚ DESPLEGADO */
-
-    header nav.is-open {
+    #main-nav.is-open {
         display: flex;
         flex-direction: column;
+        align-items: stretch;
     }
 
-    .menu {
+    #main-nav ul,
+    #main-nav .menu {
+        display: flex;
         flex-direction: column;
-        align-items: center;
-        gap: 18px;
+        align-items: stretch;
+        justify-content: flex-start;
+        width: 100%;
+        gap: 0;
     }
 
-    .menu a {
+    #main-nav li {
+        width: 100%;
+        text-align: center;
+    }
+
+    #main-nav a {
+        display: block;
+        width: 100%;
+        padding: 13px 10px;
         font-size: 15px;
-        letter-spacing: 1.5px;
-        padding: 8px 0;
+        letter-spacing: 0.08em;
     }
 
-    .menu a.active::after {
-        bottom: 0;
+    #main-nav a.active::after {
+        left: 35%;
+        width: 30%;
     }
-
-    /* BUSCADOR */
 
     .header-actions {
         gap: 12px;
     }
 
     .search {
-        padding-left: 12px;
-        font-size: 23px;
+        margin-right: 0;
     }
 
-    /* MOSTRAR HAMBURGUESA */
+    #search-toggle {
+        font-size: 21px;
+    }
 
     .menu-toggle {
         display: flex;
     }
 
-    /* LOGO EUROPEO */
-
     .eu-funded {
-        max-width: 125px;
+        justify-content: flex-end;
     }
 
     .eu-funded img {
-        max-height: 60px;
+        max-width: 125px;
+        max-height: 65px;
+    }
+
+    #search-results {
+        position: fixed;
+        top: 85px;
+        left: 5vw;
+        right: 5vw;
+        width: 90vw;
+        max-width: none;
+        max-height: 65vh;
     }
 }
-
-
-/* =================================
-   MÓVILES PEQUEÑOS
-================================= */
 
 @media (max-width: 480px) {
 
     header {
-        min-height: 70px;
+        min-height: 65px;
         padding: 8px 12px;
         gap: 8px;
     }
 
-    .logo {
-        max-width: 135px;
-    }
-
     .logo img {
+        max-width: 135px;
         max-height: 50px;
     }
 
     .header-actions {
-        gap: 7px;
+        gap: 8px;
     }
 
-    .search {
-        padding-left: 8px;
+    #search-toggle {
         font-size: 19px;
     }
 
     .menu-toggle {
         width: 32px;
-        height: 35px;
+        height: 34px;
+        padding: 5px;
+        gap: 5px;
     }
 
     .menu-toggle span {
-        width: 23px;
-    }
-
-    .eu-funded {
-        max-width: 85px;
+        width: 22px;
     }
 
     .eu-funded img {
-        max-height: 45px;
+        max-width: 85px;
+        max-height: 48px;
+    }
+
+    #main-nav {
+        padding: 10px 12px 20px;
+    }
+
+    #main-nav a {
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+    #search-results {
+        top: 75px;
+        max-height: 65vh;
     }
 }
 
-main{
-    flex:1;
-    border-top: 0.5px solid var(--detail-color);
-    border-bottom: 0.5px solid var(--detail-color);
+/* =========================================================
+   5. SEARCH RESULTS
+   ========================================================= */
+
+#search-results {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    z-index: 2000;
+
+    display: none;
+
+    width: 420px;
+    max-width: min(420px, 85vw);
+    max-height: 420px;
+    padding: 10px;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    background: #080720;
+
+    border: 1px solid rgba(168, 218, 220, 0.4);
+    border-radius: 10px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+
+    scrollbar-width: thin;
+    scrollbar-color: #A8DADC #080720;
 }
 
-.science-hero,
-.technology-hero,
-.usecases-hero,
-.consortium-hero,
-.news-hero{
-
-    text-align:center;
-
-    width:min(1200px,90vw);
-
-    margin:0 auto;
-
-    padding:1rem 0;
+#search-results:not([hidden]) {
+    display: block;
 }
 
-.science-hero h1,
-.technology-hero h1,
-.usecases-hero h1,
-.consortium-hero h1,
-.news-hero h1{
-
-    font-size:clamp(3rem,5vw,5rem);
-
-    margin:1rem 0 .2rem 0;
+#search-results[hidden] {
+    display: none !important;
 }
 
-.header,
-.footer {
-    max-width: 90vw;
-    margin: 0 auto;
+.search-result {
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+    padding: 11px 12px;
+
+    color: var(--text-color);
+    text-decoration: none;
+
+    border-bottom: 1px solid rgba(168, 218, 220, 0.15);
+    border-radius: 5px;
+
+    overflow-wrap: anywhere;
 }
 
-.page-title{
-
-    font-size:clamp(3rem,5vw,5.5rem);
-
-    line-height:.95;
-
-    font-weight:800;
-
-    text-transform:uppercase;
+.search-result:hover {
+    background: rgba(168, 218, 220, 0.1);
 }
 
-.title-accent{
+.search-result-category {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: var(--accent-color);
+    font-size: 0.7rem;
+}
+
+.search-result-title {
+    display: block;
+
+    margin: 0 0 5px;
+
+    color: var(--accent-color);
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.35;
+
+    overflow-wrap: anywhere;
+}
+
+.search-result-description {
+    display: block;
+
+    margin: 0;
+
+    color: rgba(241, 250, 238, 0.8);
+    font-size: 0.82rem;
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+.search-results-heading,
+.search-no-results {
+    padding: 8px;
+
+    color: var(--text-color);
+    font-size: 0.85rem;
+}
+
+.search-no-results {
+    margin: 0;
+    padding: 12px;
+}
+
+
+/* Scrollbar del buscador */
+
+#search-results::-webkit-scrollbar {
+    width: 6px;
+    height: 0;
+}
+
+#search-results::-webkit-scrollbar:horizontal {
+    display: none;
+}
+
+#search-results::-webkit-scrollbar-track {
+    background: #080720;
+    border-radius: 10px;
+}
+
+#search-results::-webkit-scrollbar-thumb {
+    background: var(--accent-color);
+    border-radius: 10px;
+}
+
+#search-results::-webkit-scrollbar-thumb:hover {
+    background: #7FC8C9;
+}
+
+
+/* =========================================================
+   7. PAGE TITLES
+   No se redefinen aquí los tamaños de los héroes.
+   Cada página conserva sus propias dimensiones.
+   ========================================================= */
+
+.page-title {
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    line-height: 1.15;
+}
+
+.title-accent {
     color: var(--title-accent);
 }
 
-.footer{
+
+/* =========================================================
+   8. GLOBAL CONTENT STYLES
+   ========================================================= */
+
+.science-focus,
+.technology-focus,
+.usecases-focus {
+    color: var(--accent-color);
+}
+
+
+/* =========================================================
+   9. FOOTER
+   ========================================================= */
+
+footer,
+.footer {
+    width: 100%;
+    margin-top: auto;
+    padding: 0.7rem var(--page-padding);
+
+    color: var(--text-color);
     text-align: center;
-    font-size: clamp(0.75rem, 0.3vw + 0.65rem, 0.9rem);
-    padding:  1rem 0;
-    margin-top: 0rem;
+
+    font-size: clamp(0.7rem, 0.9vw, 0.85rem);
+    line-height: 1.3;
+
+    border-top: 1px solid var(--detail-color);
+}
+
+.footer {
+    max-width: 100%;
+}
+
+.footer {
+    position: relative;
+    display: flex;
     align-items: center;
     justify-content: center;
 }
 
-.footer p{
-    opacity:.85;
-    margin:0;
+.footer p {
+    margin: 0;
 }
 
-/* ===================================
-   HEADER RESPONSIVE
-=================================== */
+.footer-linkedin {
+    position: absolute;
+    right: var(--page-padding);
+    top: 50%;
+    transform: translateY(-50%);
 
-@media (max-width: 1300px){
+    color: var(--detail-color);
+    font-size: 1.35rem;
 
-    .menu{
-        gap:0.5rem;
-    }
-
-    .menu a{
-
-        font-size:0.75rem;
-
-        letter-spacing:1px;
-    }
-
-    .eu-funded img{
-        height:90px;
-    }
-
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-@media (max-width: 1150px){
-
-    .menu{
-        gap:0.3rem;
-    }
-
-    .menu a{
-
-        font-size:0.65rem;
-
-        letter-spacing:0.5px;
-    }
-
-    .logo img{
-        height:70px;
-    }
-
-    .eu-funded img{
-        height:70px;
-    }
-
+.footer-linkedin:hover {
+    color: var(--title-accent);
 }
 
-@media (max-width: 1100px) {
+/* =========================================================
+   14. ACCESSIBILITY AND REDUCED MOTION
+   ========================================================= */
 
-    header {
-        grid-template-columns:
-            minmax(110px, 18vw)
-            minmax(0, 1fr)
-            minmax(85px, 13vw);
+#main-nav a:focus-visible,
+#search-toggle:focus-visible,
+#site-search:focus-visible,
+.menu-toggle:focus-visible,
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 4px;
+}
 
-        gap: 8px;
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+/* FOOTER RESPONSIVE - TODAS LAS PÁGINAS */
+@media (max-width: 768px) {
+
+    .footer {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: .5rem;
+        padding: .7rem var(--page-padding);
     }
 
-    .menu {
-        gap: clamp(4px, 0.7vw, 9px);
+    .footer p {
+        text-align: center;
     }
 
-    .menu a {
-        font-size: clamp(9px, 0.85vw, 11px);
-        letter-spacing: 0;
-    }
-
-    .search {
-        margin-left: 8px;
-        padding-left: 8px;
+    .footer-linkedin {
+        position: static;
+        transform: none;
+        font-size: 1.25rem;
+        margin-top: .2rem;
     }
 }

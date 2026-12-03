@@ -1,24 +1,69 @@
 
-const menuToggle = document.getElementById("menu-toggle");
-const mainNav = document.getElementById("main-nav");
+/* =========================================================
+   M-BARC - GLOBAL HEADER
+   header.js
+   Shared navigation for all website pages
+   ========================================================= */
 
-if (menuToggle && mainNav) {
+document.addEventListener("DOMContentLoaded", () => {
+
+    const menuToggle = document.getElementById("menu-toggle");
+    const mainNav = document.getElementById("main-nav");
+
+    // Stop if the page does not contain the navigation
+    if (!menuToggle || !mainNav) {
+        return;
+    }
+
+    const desktopBreakpoint = window.matchMedia("(min-width: 901px)");
+
+    /* =====================================================
+       OPEN MENU
+       ===================================================== */
+
+    function openMenu() {
+        mainNav.classList.add("is-open");
+        menuToggle.classList.add("active");
+
+        menuToggle.setAttribute("aria-expanded", "true");
+        menuToggle.setAttribute("aria-label", "Close menu");
+    }
+
+
+    /* =====================================================
+       CLOSE MENU
+       ===================================================== */
+
+    function closeMenu() {
+        mainNav.classList.remove("is-open");
+        menuToggle.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open menu");
+    }
+
+
+    /* =====================================================
+       TOGGLE MENU
+       ===================================================== */
 
     menuToggle.addEventListener("click", () => {
 
-        const isOpen = mainNav.classList.toggle("is-open");
+        const isOpen = mainNav.classList.contains("is-open");
 
-        menuToggle.classList.toggle("active", isOpen);
+        if (isOpen) {
+            closeMenu();
+        } else {
+            openMenu();
+        }
 
-        menuToggle.setAttribute("aria-expanded", isOpen);
-
-        menuToggle.setAttribute(
-            "aria-label",
-            isOpen ? "Cerrar menú" : "Abrir menú"
-        );
     });
 
-    // Cerrar al seleccionar un enlace
+
+    /* =====================================================
+       CLOSE MENU WHEN CLICKING A NAVIGATION LINK
+       ===================================================== */
+
     mainNav.querySelectorAll("a").forEach(link => {
 
         link.addEventListener("click", () => {
@@ -27,7 +72,11 @@ if (menuToggle && mainNav) {
 
     });
 
-    // Cerrar con ESC
+
+    /* =====================================================
+       CLOSE MENU WITH ESCAPE KEY
+       ===================================================== */
+
     document.addEventListener("keydown", event => {
 
         if (event.key === "Escape") {
@@ -36,22 +85,49 @@ if (menuToggle && mainNav) {
 
     });
 
-    // Cerrar al volver a escritorio
-    window.addEventListener("resize", () => {
 
-        if (window.innerWidth > 900) {
+    /* =====================================================
+       CLOSE MENU WHEN CLICKING OUTSIDE
+       ===================================================== */
+
+    document.addEventListener("click", event => {
+
+        const clickedInsideMenu = mainNav.contains(event.target);
+        const clickedToggle = menuToggle.contains(event.target);
+
+        if (
+            mainNav.classList.contains("is-open") &&
+            !clickedInsideMenu &&
+            !clickedToggle
+        ) {
             closeMenu();
         }
 
     });
 
-    function closeMenu() {
 
-        mainNav.classList.remove("is-open");
-        menuToggle.classList.remove("active");
+    /* =====================================================
+       RESET MENU WHEN RETURNING TO DESKTOP
+       ===================================================== */
 
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Abrir menú");
+    function handleBreakpointChange(event) {
+
+        if (event.matches) {
+            closeMenu();
+        }
 
     }
-}
+
+    desktopBreakpoint.addEventListener(
+        "change",
+        handleBreakpointChange
+    );
+
+
+    /* =====================================================
+       INITIAL STATE
+       ===================================================== */
+
+    closeMenu();
+
+});

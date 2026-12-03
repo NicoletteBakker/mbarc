@@ -1,37 +1,41 @@
-[
-  {
-    "title": "Home",
-    "url": "indexw.html",
-    "content": "Welcome to our website! Explore our content and learn more about our work."
-  },
-  {
-    "title": "Technology",
-    "url": "technology.html",
-    "content": "Technology overview, applications, innovations..."
-  },
-  {
-    "title": "Project",
-    "url": "projects.html",
-    "content": "Research projects, funding, collaborations..."
-  },
-  {
-    "title": "Science",
-    "url": "science.html",
-    "content": "List of publications, journals, authors, competitive.."
-  },
-  {
-    "title": "Use Cases",
-    "url": "use-cases.html",
-    "content": "Real-world applications, case studies, user scenarios..."
-  },
-  {
-    "title": "Consortium",
-    "url": "consortium.html",
-    "content": "Consortium members, partnerships, collaborative efforts..."
-  },
-  {
-    "title": "News",
-    "url": "news.html",
-    "content": "Latest news, announcements, events..."
-  }
-]
+
+{
+  "pages": [
+    {
+      "title": "Home",
+      "description": "M-BARC project overview, microlaser acoustic sensors and mechanical barcoding of cells and particles.",
+      "keywords": "M-BARC, project, microlaser, acoustic sensors, mechanical barcoding, cells, particles",
+      "url": "index.html"
+    },
+    {
+      "title": "Science",
+      "description": "Scientific publications, conferences, research results and science outreach activities.",
+      "keywords": "science, publications, research, conferences, outreach, scientific results",
+      "url": "science.html"
+    },
+    {
+      "title": "Technology",
+      "description": "M-BARC technology, mechanical barcoding, patents, technology transfer and end-user validation.",
+      "keywords": "technology, patent, mechanical barcoding, microlaser, microfluidics, technology transfer",
+      "url": "technology.html"
+    },
+    {
+      "title": "Use Cases",
+      "description": "Applications of M-BARC in in vitro fertilisation, antimicrobial resistance and drug screening.",
+      "keywords": "use cases, IVF, AMR, antimicrobial resistance, organoids, spheroids, drug screening",
+      "url": "use_cases.html"
+    },
+    {
+      "title": "News",
+      "description": "Latest M-BARC project news, announcements, meetings and events.",
+      "keywords": "news, announcements, meetings, events, project updates",
+      "url": "news.html"
+    },
+    {
+      "title": "Consortium",
+      "description": "M-BARC consortium partners, institutions, researchers and project participants.",
+      "keywords": "consortium, partners, institutions, researchers, participants, coordinator",
+      "url": "consortium.html"
+    }
+  ]
+}

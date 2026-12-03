@@ -77,6 +77,10 @@ fetch("data/news.json")
             </article>
 
         `;
+                window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+        });
 
     })
     .catch(error => {
