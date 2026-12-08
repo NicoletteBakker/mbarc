@@ -1,8 +1,3 @@
-console.log("NEWS JS FUNCIONA");
-
-console.log("NEWS JS FUNCIONA");
-
-console.log("NEWS JS FUNCIONA");
 
 fetch("data/news.json")
     .then(response => response.json())
@@ -10,9 +5,6 @@ fetch("data/news.json")
 
         const container =
             document.getElementById("news-feed");
-
-        console.log(data);
-        console.log(container);
 
         data.news.forEach(item => {
 

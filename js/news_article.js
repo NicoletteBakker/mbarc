@@ -1,21 +1,14 @@
-console.log("NEWS ARTICLE FUNCIONA");
 
-const params =
-    new URLSearchParams(window.location.search);
-
-const articleId =
-    params.get("id");
-
-console.log(articleId);
+const params = new URLSearchParams(window.location.search);
+const articleId = params.get("id");
 
 fetch("data/news.json")
     .then(response => response.json())
     .then(data => {
 
-        const article =
-            data.news.find(
-                item => item.id === articleId
-            );
+        const article = data.news.find(
+            item => item.id === articleId
+        );
 
         const container =
             document.getElementById("article-container");
@@ -31,10 +24,9 @@ fetch("data/news.json")
             return;
         }
 
-        const paragraphs =
-            article.content
-                .map(text => `<p>${text}</p>`)
-                .join("");
+        const paragraphs = article.content
+            .map(text => `<p>${text}</p>`)
+            .join("");
 
         container.innerHTML = `
 
@@ -77,14 +69,13 @@ fetch("data/news.json")
             </article>
 
         `;
-                window.scrollTo({
-                top: 0,
-                behavior: "smooth"
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
         });
 
     })
     .catch(error => {
-
         console.error(error);
-
     });

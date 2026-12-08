@@ -10,13 +10,6 @@ html {
     margin: 0 auto;
 }
 
-.consortium-page {
-    width: min(1400px, 90%);
-    margin: 0 auto;
-    padding: 0 2rem;
-    box-sizing: border-box;
-}
-
 .consortium-hero {
     text-align: center;
     padding: 1.5rem 0 2rem;
@@ -82,27 +75,6 @@ html {
     box-shadow: 0 0 20px rgba(79, 89, 242, .35);
 }
 
-.institution-name {
-    white-space: normal;
-    overflow-wrap: anywhere;
-}
-
-.institution-badge {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 48px;
-    height: 32px;
-    padding: 0 12px;
-    border-radius: 999px;
-    background: var(--text-color);
-    color: #262626;
-    font-size: .75rem;
-    font-weight: 700;
-    white-space: nowrap;
-    flex-shrink: 0;
-}
-
 .institution-section {
     padding-top: 2rem;
     padding-bottom: 1.5rem;
@@ -121,16 +93,6 @@ html {
     margin-bottom: 1rem;
 }
 
-.institution-header img {
-    width: min(180px, 70%);
-    height: 90px;
-    object-fit: contain;
-    background: white;
-    padding: 12px;
-    border-radius: 12px;
-    box-sizing: border-box;
-}
-
 .institution-header h2 {
     text-transform: uppercase;
     letter-spacing: 3px;
@@ -140,37 +102,11 @@ html {
     overflow-wrap: anywhere;
 }
 
-.institution-header h2 a {
-    color: white;
-    text-decoration: none;
-}
-
 .institution-country {
     margin-top: .5rem;
     color: rgba(255, 255, 255, .7);
     font-size: 1rem;
     letter-spacing: 1px;
-}
-
-.institution-header h2 a:hover {
-    color: var(--title-accent);
-}
-
-.institution-header p {
-    opacity: .8;
-}
-
-.institution-logo {
-    width: min(220px, 100%);
-    height: 120px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: white;
-    border-radius: 16px;
-    padding: 1rem;
-    flex-shrink: 0;
-    box-sizing: border-box;
 }
 
 .participants-grid {
@@ -302,11 +238,6 @@ html {
 }
 
 @media (max-width: 768px) {
-    .consortium-page {
-        width: 94%;
-        padding: 0;
-    }
-
     .consortium-hero {
         padding: 1rem 0 .5rem;
     }
@@ -382,20 +313,9 @@ html {
         border-radius: 10px;
     }
 
-    .institution-badge {
-        min-width: 36px;
-        height: 26px;
-        padding: 0 8px;
-        font-size: .65rem;
-    }
-
     .institution-section {
         padding-top: 1.2rem;
         padding-bottom: 1rem;
-    }
-
-    .institution-header img {
-        height: 75px;
     }
 
     .institution-header h2 {
@@ -489,5 +409,5 @@ html {
         height: 85px;
         flex-basis: 85px;
         font-size: 1.4rem;
-}
+    }
 }

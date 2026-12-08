@@ -1,186 +1,178 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/index.css">
-  <title>M-BARC</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Knewave&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>M-BARC</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet">
+
+    <script src="js/header.js" defer></script>
 </head>
 
-<script src="js/header.js" defer></script>
 <body>
 
-  <!-- HEADER SUPERIOR -->
+    <!-- HEADER SUPERIOR -->
+    <header>
 
-
-<header>
-
-    <!-- Logo M-BARC -->
-    <div class="logo">
-        <img src="assets/logo/LogoNeon.png" alt="Logo M-BARC">
-    </div>
-
-    <!-- Navegación -->
-    <nav id="main-nav">
-        <ul class="menu">
-            <li><a class="active" href="index.html">HOME</a></li>
-            <li><a href="science.html">SCIENCE</a></li>
-            <li><a href="technology.html">TECHNOLOGY</a></li>
-            <li><a href="use_cases.html">USE CASES</a></li>
-            <li><a href="news.html">NEWS</a></li>
-            <li><a href="consortium.html">CONSORTIUM</a></li>
-        </ul>
-    </nav>
-
-    <!-- Acciones: buscador y hamburguesa -->
-    <div class="header-actions">
-        
-        <button
-            class="menu-toggle"
-            id="menu-toggle"
-            type="button"
-            aria-label="Abrir menú"
-            aria-expanded="false"
-            aria-controls="main-nav"
-            >
-            <span></span>
-            <span></span>
-            <span></span>
-        </button> 
-
-    <div class="search">
-
-        <button
-            type="button"
-            id="search-toggle"
-            aria-label="Open search"
-            aria-expanded="false"
-            aria-controls="site-search"
-        >
-            <i class="fas fa-search" aria-hidden="true"></i>
-        </button>
-
-        <input
-            type="search"
-            id="site-search"
-            placeholder="Search..."
-            aria-label="Search the website"
-            aria-controls="search-results"
-            aria-autocomplete="list"
-            autocomplete="off"
-        >
-
-        <div
-            id="search-results"
-            role="region"
-            aria-label="Search results"
-            aria-live="polite"
-        ></div>
-
-    </div>
-
-    <!-- Logo Unión Europea -->
-    <div class="eu-funded">
-        <img src="assets/logo/eulogo03.png"
-             alt="European Union flag">
-    </div>
-
-</header>
-
-
-
-  <!-- CONTENIDO PRINCIPAL -->
-  <main>
-
-    <!-- CONTENIDO CENTRAL (antes column2) -->
-    
-    <section class="hero-section">
-
-    <section class="hero">
-
-        <div class="hero-image">  
-          <img src="assets/img/chip_biosensor.png" alt="Chip Biosensor">
-          <p class="hero-caption">Chip Biosensor AI-assisted concept</p>
+        <!-- Logo M-BARC -->
+        <div class="logo">
+            <img src="assets/logo/MBarc_logo.png" alt="Logo M-BARC">
         </div>
 
-        <div class="hero-text">
-            <h1>
-              <span class="hero-top">SENSING A BRIGHTER</span>
-              <span class="title-accent hero-europe">EUROPE</span>
-            </h1>
-            <h2>Mechanics. Cells. New Insights.</h2>
-            <p>Microlaser Acoustic Sensors for Mechanical Barcoding of Cells and Particles</p>
-            
-            <div class="hero-meta">
-              <span class="line"></span>
-              <span>HORIZON Europe</span>
-              <span>•</span>
-              <span>2026-2030</span>
+        <!-- Navegación -->
+        <nav id="main-nav">
+            <ul class="menu">
+                <li><a class="active" href="index.html">HOME</a></li>
+                <li><a href="science.html">SCIENCE</a></li>
+                <li><a href="technology.html">TECHNOLOGY</a></li>
+                <li><a href="use_cases.html">USE CASES</a></li>
+                <li><a href="news.html">NEWS</a></li>
+                <li><a href="consortium.html">CONSORTIUM</a></li>
+            </ul>
+        </nav>
+
+        <!-- Acciones: buscador y hamburguesa -->
+        <div class="header-actions">
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="main-nav"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="search">
+
+                <button
+                    type="button"
+                    id="search-toggle"
+                    aria-label="Open search"
+                    aria-expanded="false"
+                    aria-controls="site-search"
+                >
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                </button>
+
+                <input
+                    type="search"
+                    id="site-search"
+                    placeholder="Search..."
+                    aria-label="Search the website"
+                    aria-controls="search-results"
+                    aria-autocomplete="list"
+                    autocomplete="off"
+                >
+
+                <div
+                    id="search-results"
+                    role="region"
+                    aria-label="Search results"
+                    aria-live="polite"
+                ></div>
+
             </div>
-          </div>
-        
-    </section>
+        </div>  
+        <!-- Logo Unión Europea -->
+        <div class="eu-funded">
+            <img src="assets/logo/EU_logo.png" alt="European Union flag">
+        </div>
 
 
+    </header>
 
-    <section class="stats">
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
 
-        <a href="use_cases.html#ivf" class="stat-card ivf">
-          <div>
-              <h3>IVF</h3>
-              <p>Embryo Selection</p>
-          </div>
+        <section class="hero-section">
+
+            <section class="hero">
+
+                <div class="hero-image">
+                    <img src="assets/img/index/chip_biosensor.png" alt="Chip Biosensor">
+                    <p class="hero-caption">Chip Biosensor AI-assisted concept</p>
+                </div>
+
+                <div class="hero-text">
+                    <h1>
+                        <span class="hero-top">SENSING A BRIGHTER</span>
+                        <span class="title-accent hero-europe">EUROPE</span>
+                    </h1>
+
+                    <h2>Mechanics. Cells. New Insights.</h2>
+
+                    <p>Microlaser Acoustic Sensors for Mechanical Barcoding of Cells and Particles</p>
+
+                    <div class="hero-meta">
+                        <span class="line"></span>
+                        <span>HORIZON Europe</span>
+                        <span>•</span>
+                        <span>2026-2030</span>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="stats">
+
+                <a href="use_cases.html#ivf" class="stat-card ivf">
+                    <div>
+                        <h3>IVF</h3>
+                        <p>Embryo Selection</p>
+                    </div>
+                </a>
+
+                <a href="use_cases.html#amr" class="stat-card amr">
+                    <div>
+                        <h3>AMR</h3>
+                        <p>Antibiotic Susceptibility</p>
+                    </div>
+                </a>
+
+                <a href="use_cases.html#organoids" class="stat-card organoids">
+                    <div>
+                        <h3>Organoids</h3>
+                        <p>Drug Screening</p>
+                    </div>
+                </a>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 HORIZON-CL4-2025-04-DIGITAL-EMERGING-01. All rights reserved.</p>
+
+        <a
+            href="https://www.linkedin.com/company/m-barc/posts/"
+            class="footer-linkedin"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="M-BARC on LinkedIn"
+        >
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
         </a>
+    </footer>
 
-        <a href="use_cases.html#amr" class="stat-card amr">
-            <div>
-                <h3>AMR</h3>
-                <p>Antibiotic Susceptibility</p>
-            </div>
-        </a>
-
-        <a href="use_cases.html#organoids" class="stat-card organoids">
-            <div>
-                <h3>Organoids</h3>
-                <p>Drug Screening</p>
-            </div>
-        </a>
-
-    </section>
-
-</section>
-    
-</main>
-
-<!-- FOOTER -->
-<footer class="footer">
-    <p>&copy; 2026 HORIZON-CL4-2025-04-DIGITAL-EMERGING-01. All rights reserved.</p>
-    <a
-        href="https://www.linkedin.com/company/m-barc/posts/"
-        class="footer-linkedin"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="M-BARC on LinkedIn"
-       >
-        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-    </a>
-</footer>
- 
-
-<!-- Scripts -->
-
-<script
-  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-</script>
-
-<!-- Search functionality -->
-<script src="js/search.js"></script>
+    <!-- Search functionality -->
+    <script src="js/search.js"></script>
 
 </body>
 </html>

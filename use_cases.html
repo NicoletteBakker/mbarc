@@ -1,41 +1,44 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/usecases.css">
-  <title>M-BARC</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>M-BARC</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/usecases.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script src="js/header.js" defer></script>
 </head>
 
-<script src="js/header.js" defer></script>
 <body>
-  <!-- HEADER SUPERIOR -->
-<!-- HEADER -->
 
-  <header>
+    <!-- HEADER -->
+    <header>
 
-      <!-- Logo M-BARC -->
-      <div class="logo">
-          <img src="assets/logo/LogoNeon.png" alt="Logo M-BARC">
-      </div>
+        <!-- Logo M-BARC -->
+        <div class="logo">
+            <img src="assets/logo/MBarc_logo.png" alt="Logo M-BARC">
+        </div>
 
-      <!-- Navegación -->
-      <nav id="main-nav">
-          <ul class="menu">
-              <li><a href="index.html">HOME</a></li>
-              <li><a href="science.html">SCIENCE</a></li>
-              <li><a href="technology.html">TECHNOLOGY</a></li>
-              <li><a class="active" href="use_cases.html">USE CASES</a></li>
-              <li><a href="news.html">NEWS</a></li>
-              <li><a href="consortium.html">CONSORTIUM</a></li>
-          </ul>
-      </nav>
+        <!-- Navegación -->
+        <nav id="main-nav">
+            <ul class="menu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="science.html">SCIENCE</a></li>
+                <li><a href="technology.html">TECHNOLOGY</a></li>
+                <li><a class="active" href="use_cases.html">USE CASES</a></li>
+                <li><a href="news.html">NEWS</a></li>
+                <li><a href="consortium.html">CONSORTIUM</a></li>
+            </ul>
+        </nav>
 
         <!-- Acciones: buscador y hamburguesa -->
         <div class="header-actions">
-        
+
             <button
                 class="menu-toggle"
                 id="menu-toggle"
@@ -43,11 +46,11 @@
                 aria-label="Abrir menú"
                 aria-expanded="false"
                 aria-controls="main-nav"
-                >
+            >
                 <span></span>
                 <span></span>
                 <span></span>
-            </button> 
+            </button>
 
             <div class="search">
 
@@ -82,42 +85,40 @@
 
         </div>
 
-      <!-- Logo Unión Europea -->
-      <div class="eu-funded">
-          <img src="assets/logo/eulogo03.png"
-              alt="European Union flag">
-      </div>
+        <!-- Logo Unión Europea -->
+        <div class="eu-funded">
+            <img src="assets/logo/EU_logo.png" alt="European Union flag">
+        </div>
 
-  </header>
+    </header>
 
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
 
+        <section class="usecases-hero">
 
-  <!-- CONTENIDO PRINCIPAL -->
-<main>
+            <h1>
+                USE <span class="title-accent">CASES</span>
+            </h1>
 
-    <section class="usecases-hero">
+            <p>
+                Discover the biomedical challenges addressed by M-BARC technology.
+            </p>
 
-        <h1>
-            USE <span class="title-accent">CASES</span>
-        </h1>
+        </section>
 
-        <p>
-            Discover the biomedical challenges addressed by M-BARC technology.
-        </p>
+        <section id="usecases-details"></section>
 
-    </section>
+    </main>
 
-    <section id="usecases-details">
+    <!-- CONTENIDO DINÁMICO -->
+    <script src="js/usecases.js"></script>
 
-    </section>
-
-</main>
-
-<script src="js/usecases.js"></script>
-
-  <!-- FOOTER -->
+    <!-- FOOTER -->
     <footer class="footer">
+
         <p>&copy; 2026 HORIZON-CL4-2025-04-DIGITAL-EMERGING-01. All rights reserved.</p>
+
         <a
             href="https://www.linkedin.com/company/m-barc/posts/"
             class="footer-linkedin"
@@ -127,17 +128,11 @@
         >
             <i class="fab fa-linkedin-in" aria-hidden="true"></i>
         </a>
+
     </footer>
- 
 
-<!-- Scripts -->
-
-<script
-  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-</script>
-
-<!-- Search functionality -->
-<script src="js/search.js"></script>
+    <!-- SEARCH -->
+    <script src="js/search.js"></script>
 
 </body>
 </html>

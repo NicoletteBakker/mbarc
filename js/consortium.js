@@ -104,13 +104,7 @@ fetch("data/consortium.json")
                     <div class="institution-header">
 
                         <h2>
-                            <a
-                                href="${institution.website}"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                ${institution.name.toUpperCase()}
-                            </a>
+                            ${institution.name.toUpperCase()}
                         </h2>
 
                         <div class="institution-meta">
@@ -129,7 +123,7 @@ fetch("data/consortium.json")
 
                         <div class="institution-website">
                             <a
-                                href="${institution.website}"
+                                href="${institution.researchGroup}"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >

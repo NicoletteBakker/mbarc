@@ -3,7 +3,6 @@
     {
       "id": "vu",
       "name": "Vrije Universiteit Amsterdam",
-      "website": "https://www.vu.nl/en/",
       "shortName": "VU",
       "country": "Netherlands",
       "role": "Coordinator",
@@ -13,28 +12,27 @@
           "name": "Imran Avci",
           "position": "Project Coordinator",
           "email": "b.i.avci@vu.nl",
-          "photo": "assets/img/consortium/id1.jpg"
+          "photo": ""
         },
         {
           "name": "Mekky Zaidi",
           "position": "Research Scientist",
           "email": "s.m.zaidi@vu.nl",
-          "photo": "assets/img/consortium/id2.jpg"
+          "photo": ""
         },
         {
           "name": "Abdusame O. N.Berish",
           "position": "Research Scientist",
           "email": "a.o.n.berish@vu.nl",
-          "photo": "assets/img/consortium/id2.jpg"
+          "photo": ""
         }
       ],
-      "researchGroup": ""
+      "researchGroup": "https://www.vu.nl/en/"
     },
 
         {
       "id": "wut",
       "name": "Warsaw University of Technology",
-      "website": "https://www.pw.edu.pl/engpw",
       "shortName": "WUT",
       "country": "Poland",
       "role": "Coordinator",
@@ -44,22 +42,21 @@
           "name": "Muhammad Ali Butt",
           "position": "Project Coordinator",
           "email": "ali.butt@pw.edu.pl",
-          "photo": "assets/img/consortium/id3.jpg"
+          "photo": ""
         },
         {
           "name": "Bartosz Janaszek",
           "position": "Research Scientist",
           "email": "Bartosz.Janaszek@pw.edu.pl",
-          "photo": "assets/img/consortium/id4.jpg"
+          "photo": ""
         }
       ],
-      "researchGroup": ""
+      "researchGroup": "https://www.pw.edu.pl/engpw"
     },
 
     {
       "id": "urv",
       "name": "Universitat Rovira i Virgili",
-      "website": "https://www.urv.cat/",
       "shortName": "URV",
       "country": "Spain",
       "logo": "assets/logo/URV_logo.jpg",
@@ -68,13 +65,13 @@
           "name": "Xavier Mateos",
           "position": "Principal Investigator",
           "email": "xavier.mateos@urv.cat",
-          "photo": "assets/img/consortium/id5.jpg"
+          "photo": ""
         },
         {
           "name": "Mohammadali Zoljalali",
           "position": "Postdoctoral Researcher",
           "email": "mohammadali.zoljalali@urv.cat",
-          "photo": "assets/img/consortium/id5.jpg"
+          "photo": ""
         }
       ],
       "researchGroup": "https://www.urv.cat/dquimfi/ficma/en/index.html"
@@ -83,16 +80,15 @@
     {
       "id": "fhi",
       "name": "Fraunhofer Institute for Reliability and Microintegration",
-      "website": "https://www.fraunhofer.de/en.html",
       "shortName": "FHI",
       "country": "Germany",
-      "logo": "assets/logo/Fraunhofer-logo.png",
+      "logo": "assets/logo/Fraunhofer_logo.png",
       "participants": [
         {
           "name": "Tolga Tekin",
           "position": "Principal Investigator",
           "email": "tolga.tekin@izm.fraunhofer.de",
-          "photo": "assets/img/consortium/id6.jpg"
+          "photo": ""
         },
         {
           "name": "Martin Paulmichl",
@@ -107,35 +103,45 @@
           "photo": ""
         }
       ],
-      "researchGroup": ""
+      "researchGroup": "https://www.fraunhofer.de/en.html"
     },
 
       {
       "id": "ve",
       "name": "Vet Embryo",
-      "website": "https://www.vetembryo.com/",
       "shortName": "VE",
       "country": "Denmark",
       "role": "Coordinator",
-      "logo": "assets/logo/vetembryo-logo_0.png",
+      "logo": "assets/logo/VetEmbryo_logo.png",
       "participants": [
         {
           "name": "Emma Lorenzen",
-          "position": "Project Coordinator",
+          "position": "DVM, PhD",
           "email": "el@vetembryo.dk",
-          "photo": ""
+          "photo": "assets/img/consortium/EmmaLorenzen.png"
+        },
+        {
+          "name": "Janine Spanner",
+          "position": "DVM, CertAVP Equine Stud Medicine",
+          "email": "js@vetembryo.dk",
+          "photo": "assets/img/consortium/JanineSpanner.png"
+        },
+        {
+          "name": "Andreas Carstensen",
+          "position": "Cand. agro, PhD",
+          "email": "ac@vetembryo.dk",
+          "photo": "assets/img/consortium/AndreasCarstensen.png"
         }
       ],
-      "researchGroup": ""
+      "researchGroup": "https://vetembryo.com/"
     },
 
       {
         "id": "no",
         "name": "Nostics",
-        "website": "https://www.nostics.com/",
         "shortName": "NO",
         "country": "Netherlands",
-        "logo": "assets/logo/Nostics.jpg",
+        "logo": "assets/logo/Nostics_logo.jpg",
         "participants": [
           {
             "name": "Isabell Trinh",
@@ -150,13 +156,12 @@
             "photo": ""
           }
         ],
-      "researchGroup": ""
+      "researchGroup": "https://www.nostics.com/"
       },
 
       {
         "id": "4d",
         "name": "4D Cell",
-        "website": "https://www.4dcell.com/",
         "shortName": "4D",
         "country": "France",
         "logo": "assets/logo/4dcell_logo.jpg",
@@ -168,7 +173,7 @@
             "photo": ""
           }
         ],
-      "researchGroup": ""
+      "researchGroup": "https://www.4dcell.com/"
       }
   ]
 }

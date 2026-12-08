@@ -1,115 +1,120 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/news_article.css">
-  <title>M-BARC</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>M-BARC</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/news_article.css">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+    <!-- Header -->
+    <script src="js/header.js" defer></script>
 </head>
 
-<script src="js/header.js" defer></script>
 <body>
-  <!-- HEADER SUPERIOR -->
 
-  <header>
+    <!-- HEADER -->
+    <header>
 
-      <!-- Logo M-BARC -->
-      <div class="logo">
-          <img src="assets/logo/LogoNeon.png" alt="Logo M-BARC">
-      </div>
+        <div class="logo">
+            <img src="assets/logo/MBarc_logo.png" alt="Logo M-BARC">
+        </div>
 
-      <!-- Navegación -->
-      <nav id="main-nav">
-          <ul class="menu">
-              <li><a href="index.html">HOME</a></li>
-              <li><a href="science.html">SCIENCE</a></li>
-              <li><a href="technology.html">TECHNOLOGY</a></li>
-              <li><a href="use_cases.html">USE CASES</a></li>
-              <li><a class="active" href="news.html">NEWS</a></li>
-              <li><a href="consortium.html">CONSORTIUM</a></li>
-          </ul>
-      </nav>
+        <nav id="main-nav">
+            <ul class="menu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="science.html">SCIENCE</a></li>
+                <li><a href="technology.html">TECHNOLOGY</a></li>
+                <li><a href="use_cases.html">USE CASES</a></li>
+                <li><a class="active" href="news.html">NEWS</a></li>
+                <li><a href="consortium.html">CONSORTIUM</a></li>
+            </ul>
+        </nav>
 
-      <!-- Acciones: buscador y hamburguesa -->
-      <div class="header-actions">
-        
-        <button
-            class="menu-toggle"
-            id="menu-toggle"
-            type="button"
-            aria-label="Abrir menú"
-            aria-expanded="false"
-            aria-controls="main-nav"
+        <div class="header-actions">
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="main-nav"
             >
-            <span></span>
-            <span></span>
-            <span></span>
-        </button> 
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-                <div class="search">
+            <div class="search">
 
-                    <button
-                        type="button"
-                        id="search-toggle"
-                        aria-label="Open search"
-                        aria-expanded="false"
-                        aria-controls="site-search"
-                    >
-                        <i class="fas fa-search" aria-hidden="true"></i>
-                    </button>
+                <button
+                    type="button"
+                    id="search-toggle"
+                    aria-label="Open search"
+                    aria-expanded="false"
+                    aria-controls="site-search"
+                >
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                </button>
 
-                    <input
-                        type="search"
-                        id="site-search"
-                        placeholder="Search..."
-                        aria-label="Search the website"
-                        aria-controls="search-results"
-                        aria-autocomplete="list"
-                        autocomplete="off"
-                    >
+                <input
+                    type="search"
+                    id="site-search"
+                    placeholder="Search..."
+                    aria-label="Search the website"
+                    aria-controls="search-results"
+                    aria-autocomplete="list"
+                    autocomplete="off"
+                >
 
-                    <div
-                        id="search-results"
-                        role="region"
-                        aria-label="Search results"
-                        aria-live="polite"
-                    ></div>
+                <div
+                    id="search-results"
+                    role="region"
+                    aria-label="Search results"
+                    aria-live="polite"
+                ></div>
 
-                </div>
+            </div>
 
-      </div>
+        </div>
 
-      <!-- Logo Unión Europea -->
-      <div class="eu-funded">
-          <img src="assets/logo/eulogo03.png"
-              alt="European Union flag">
-      </div>
+        <div class="eu-funded">
+            <img
+                src="assets/logo/EU_logo.png"
+                alt="European Union flag"
+            >
+        </div>
 
-  </header>
+    </header>
 
+    <!-- MAIN -->
+    <main>
 
-  <!-- CONTENIDO PRINCIPAL -->
-<main>
+        <section class="news-article-hero"></section>
 
-    <section class="news-article-hero">
+        <section id="article-container"></section>
 
-       <!-- <h1>
-            <span class="title-accent">NEWS</span>
-        </h1> -->
+    </main>
 
-    </section>
-
-    <section id="article-container">
-
-    </section>
-
-</main>
-
-  <!-- FOOTER -->
+    <!-- FOOTER -->
     <footer class="footer">
-        <p>&copy; 2026 HORIZON-CL4-2025-04-DIGITAL-EMERGING-01. All rights reserved.</p>
+
+        <p>
+            &copy; 2026 HORIZON-CL4-2025-04-DIGITAL-EMERGING-01.
+            All rights reserved.
+        </p>
+
         <a
             href="https://www.linkedin.com/company/m-barc/posts/"
             class="footer-linkedin"
@@ -119,19 +124,12 @@
         >
             <i class="fab fa-linkedin-in" aria-hidden="true"></i>
         </a>
+
     </footer>
- 
 
-<!-- Scripts -->
-
-<script
-  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-</script>
-
-<!-- Search functionality -->
-<script src="js/search.js"></script>
-<!-- News article -->
-<script src="js/news_article.js"></script>
+    <!-- SCRIPTS -->
+    <script src="js/search.js"></script>
+    <script src="js/news_article.js"></script>
 
 </body>
 </html>
