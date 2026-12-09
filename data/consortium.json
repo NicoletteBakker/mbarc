@@ -42,13 +42,13 @@
           "name": "Muhammad Ali Butt",
           "position": "Project Coordinator",
           "email": "ali.butt@pw.edu.pl",
-          "photo": ""
+          "photo": "assets/img/consortium/AliButt.png"
         },
         {
           "name": "Bartosz Janaszek",
           "position": "Research Scientist",
           "email": "Bartosz.Janaszek@pw.edu.pl",
-          "photo": ""
+          "photo": "assets/img/consortium/BartoszJanaszek.png"
         }
       ],
       "researchGroup": "https://www.pw.edu.pl/engpw"
@@ -91,19 +91,13 @@
           "photo": ""
         },
         {
-          "name": "Martin Paulmichl",
-          "position": "Principal Investigator",
-          "email": "martin.paulmichl@zv.fraunhofer.de",
-          "photo": ""
-        },
-        {
           "name": "David Antonio Hernández",
           "position": "Principal Investigator",
           "email": "david.antonio.hernandez.solarte@izm.fraunhofer.de",
           "photo": ""
         }
       ],
-      "researchGroup": "https://www.fraunhofer.de/en.html"
+      "researchGroup": "https://www.izm.fraunhofer.de"
     },
 
       {
