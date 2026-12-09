@@ -66,7 +66,7 @@
     display: grid;
 
     grid-template-columns: repeat(
-        auto-fill,
+        auto-fit,
         minmax(min(100%, 350px), 1fr)
     );
 
@@ -83,9 +83,12 @@
 
 .science-card {
     width: 100%;
+    max-width: 550px;
     min-width: 0;
     height: auto;
     min-height: 0;
+
+    justify-self: center;
 
     display: flex;
     flex-direction: column;
